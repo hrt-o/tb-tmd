@@ -1,0 +1,23 @@
+# Documents
+/docs/
+
+# Executables
+*.out
+
+# Calculation results
+*.ebraw
+*.eb
+*.plt
+*.pdf
+
+# Sample results
+!sample-nn.pdf
+!sample-nn-soc.pdf
+!sample-tnn.pdf
+!sample-tnn-soc.pdf
+
+# Error logs
+*.log
+
+# macOS
+.DS_Store

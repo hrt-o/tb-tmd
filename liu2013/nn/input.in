@@ -1,0 +1,48 @@
+&input
+
+    material = 1
+    method = 1
+    soc = 0
+
+    nk = 20
+
+    kunit = 1
+
+    np = 4
+    point_label = 'Γ', 'K', 'M', 'Γ'
+    point(:,1) = 0.0, 0.0
+    point(:,2) = 0.666666666666667, 0.333333333333333
+    point(:,3) = 0.5, 0.5
+    point(:,4) = 0.0, 0.0
+
+/
+
+
+! Input Parameters ---------------------------------------
+!
+! material : Material
+!   1: MoS2   2: WS2    3: MoSe2
+!   4: WSe2   5: MoTe2  6: WTe2
+!
+! method : Exchange-correlation approximation
+!   1: GGA    2: LDA
+!
+! soc : Spin-orbit coupling
+!   0: Without SOC
+!   1: With SOC
+!
+! ! nk : Number of k-path divisions for the Γ-K distance
+!
+! kunit : k-path distance unit
+!   1: Normalized (K-M = 1)
+!   2: Reciprocal-space distance (aB^-1)
+!   3: Reciprocal-space distance (Å^-1)
+!
+! np : Number of k-path points (2<=np<=20)
+!
+! point_label : Labels of k-path points
+!
+! point : k-path points in reciprocal lattice coordinates
+!   k = point(1,i)*b1 + point(2,i)*b2
+!
+! --------------------------------------------------------
